@@ -2,7 +2,7 @@ Welcome to the SmartDev.ConfigurationMapper wiki!
 
 **1. About ConfigurationMapper**
 
-Ih short, SmartDev.ConfigurationMapper allows you to map your ASP.NET 5 application configuration (from a `IConfiguration` instance) to POCO objects.
+In short, SmartDev.ConfigurationMapper allows you to map your ASP.NET 5 application configuration (from a `IConfiguration` instance) to POCO objects.
 
 It is particularly useful when you want an easy way to access your configuration values from your code, strongly typed and with well defined default values.
 
